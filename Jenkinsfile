@@ -11,11 +11,11 @@ pipeline {
 
     stages {
 
-        stage('Clone') {
-            steps {
-                git 'https://github.com/chandana0710/my-project.git'
-            }
-        }
+       stage('Clone') {
+    steps {
+        git branch: 'main', url: 'https://github.com/chandana0710/my-project.git'
+    }
+}
 
         stage('Install Dependencies') {
             steps {
